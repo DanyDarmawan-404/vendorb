@@ -14,7 +14,7 @@ app.get("/status", (req, res) => {
 });
 
 // === Vendor B API Route: Menggunakan CamelCase, Number, dan Boolean ===
-app.get("/produk", async (req, res, next) => {
+app.get("/products", async (req, res, next) => {
   try {
     // Query menggunakan nama kolom snake_case dari DB
     const sql = `
